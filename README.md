@@ -2,7 +2,7 @@
 
 **After a player makes two consecutive field goals, is the next shot more likely to go in than an independent-shot model would predict?**
 
-This project investigates that question using **Stephen Curry's 2023–24 season** and **Klay Thompson's 2016–17 season**, with reproducible simulations, a shot-location model, and an interactive dashboard.
+This project investigates that question using **Stephen Curry's 2023–24 season** and **Klay Thompson's 2016–17 season**, with reproducible simulations, a shot-location model, and an interactive dashboard. More player analyses are in progress!
 
 ## What is the hot hand?
 
