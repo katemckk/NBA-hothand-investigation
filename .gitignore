@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+data/raw/
+data/processed/
+data/provenance.json
+data/provenance_*.json
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+build/
+dist/
