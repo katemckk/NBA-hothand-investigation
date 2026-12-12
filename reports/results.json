@@ -1,0 +1,83 @@
+{
+  "case": "curry-2023-24",
+  "player": "Stephen Curry",
+  "season": "2023-24",
+  "season_type": "Regular Season",
+  "selection_note": "Original case study, selected before running the streak analysis.",
+  "context_url": "https://www.basketball-reference.com/players/c/curryst01.html",
+  "threshold": 2,
+  "seed": 30,
+  "repetitions": 10000,
+  "validation": {
+    "attempts": 1445,
+    "makes": 650,
+    "games": 74,
+    "three_attempts": 876,
+    "three_makes": 357,
+    "tied_clock_rows": 0
+  },
+  "observed_effect": 0.016778453373451185,
+  "hot": {
+    "attempts": 258,
+    "makes": 120,
+    "fg_pct": 0.46511627906976744
+  },
+  "other": {
+    "attempts": 1113,
+    "makes": 499,
+    "fg_pct": 0.44833782569631625
+  },
+  "bootstrap": {
+    "interval_95": [
+      -0.04869013096238189,
+      0.07703751521462658
+    ],
+    "repetitions": 2000,
+    "valid_repetitions": 2000
+  },
+  "constant_null": {
+    "mean": -0.0013276704523450219,
+    "interval_95": [
+      -0.06896761131711011,
+      0.06421520315229848
+    ],
+    "p_upper": 0.2987701229877012,
+    "valid_simulations": 10000,
+    "undefined_simulations": 0
+  },
+  "location_null": {
+    "mean": -0.001498607710051414,
+    "interval_95": [
+      -0.0704723570368832,
+      0.0655297074897951
+    ],
+    "p_upper": 0.2987701229877012,
+    "valid_simulations": 10000,
+    "undefined_simulations": 0
+  },
+  "model": {
+    "folds": 5,
+    "split": "GroupKFold by game",
+    "brier_location": 0.24271825653215728,
+    "brier_baseline": 0.24757166198579972,
+    "log_loss_location": 0.6784646989469116,
+    "log_loss_baseline": 0.68828398819602
+  },
+  "provenance": {
+    "source": "archive",
+    "url": "https://raw.githubusercontent.com/DomSamangy/NBA_Shots_04_25/177d073e3e54b369c2f9d3b94a23e6af52a41b5d/NBA_2024_Shots.csv.zip",
+    "retrieved_at_utc": "2026-12-12T20:58:26.364372+00:00",
+    "source_sha256": "ab46f9488d8fe5d39e9bff9725f64ea9f4dbe2617cf8373d9e3954bb6bb5bba8",
+    "processed_sha256": "bef623373a8c63676f27974768a668aef06ad52b1868b3920e2882fd65a5f5fc",
+    "totals_reference": "https://www.basketball-reference.com/players/c/curryst01.html",
+    "validation": {
+      "attempts": 1445,
+      "makes": 650,
+      "games": 74,
+      "three_attempts": 876,
+      "three_makes": 357,
+      "tied_clock_rows": 0
+    },
+    "coordinates": "feet; hoop at (0, 5.25), baseline at y=0"
+  }
+}
